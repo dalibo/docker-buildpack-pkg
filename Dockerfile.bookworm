@@ -1,4 +1,4 @@
-FROM dalibo/buildpack:bookworm
+FROM ghcr.io/dalibo/buildpack:bookworm
 
 COPY --from=goreleaser/nfpm:v2.43.4 /usr/bin/nfpm /usr/bin/
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/bin/
