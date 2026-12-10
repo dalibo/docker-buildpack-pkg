@@ -21,6 +21,7 @@ Outputs all RPMS in `_build/rhel<RHEL>/<specname>/`.
 - `bookworm`.
 - `jammy`.
 - `noble`.
+- `resolute`.
 - `rockylinux10`.
 - `rockylinux9`.
 - `rockylinux8`.

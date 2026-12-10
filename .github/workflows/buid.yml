@@ -27,6 +27,7 @@ jobs:
           - bookworm
           - jammy
           - noble
+          - resolute
           - rockylinux10
           - rockylinux8
           - rockylinux9
