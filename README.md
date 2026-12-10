@@ -19,7 +19,6 @@ Outputs all RPMS in `_build/rhel<RHEL>/<specname>/`.
 
 - `trixie`.
 - `bookworm`.
-- `bullseye`.
 - `jammy`.
 - `noble`.
 - `rockylinux10`.
