@@ -1,9 +1,9 @@
-# [dalibo/buildpack-pkg](https://hub.docker.com/r/dalibo/buildpack-pkg)
+# [dalibo/buildpack-pkg](https://ghcr.github.io/dalibo/buildpack-pkg)
 
 Packaging utils for building PostgreSQL tool packages.
 
 This image is built from
-[dalibo/buildpack](https://hub.dalibo.com/r/dalibo/buildpack).
+[dalibo/buildpack](https://ghcr.github.io/dalibo/buildpack).
 
 RHEL entrypoint accepts SPEC and Source files as parameters.
 Outputs all RPMS in `_build/rhel<RHEL>/<specname>/`.
@@ -19,9 +19,9 @@ Outputs all RPMS in `_build/rhel<RHEL>/<specname>/`.
 
 - `trixie`.
 - `bookworm`.
-- `bullseye`.
 - `jammy`.
 - `noble`.
+- `resolute`.
 - `rockylinux10`.
 - `rockylinux9`.
 - `rockylinux8`.
